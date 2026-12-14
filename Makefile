@@ -30,3 +30,7 @@ simple:
 
 .PHONY: default configure build clean good bad simple
 
+
+
+.PHONY: db
+db: ; @cat -- EDITING.md
